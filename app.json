@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Zaman Invest",
+    "slug": "ZamanApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A3A53"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "kg.zamaninvest.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1A3A53"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "kg.zamaninvest.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d8c7eb3a-9330-49c8-80bf-becd0d684d3b"
+      }
+    }
+  }
+}
